@@ -23,7 +23,7 @@ import { ref, onMounted } from 'vue'
 const links = ref([])
 
 onMounted(async () => {
-  const res = await fetch('http://localhost:3000/quick-link')
+  const res = await fetch(`${import.meta.env.BASE_URL}api/quick-link.json`)
   links.value = await res.json()
 })
 </script>

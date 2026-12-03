@@ -13,7 +13,7 @@ import { ref, onMounted } from 'vue'
 const items = ref([])
 
 onMounted(async () => {
-  const res = await fetch('http://localhost:3000/special-schedule')
+  const res = await fetch(`${import.meta.env.BASE_URL}api/special-schedule.json`)
   items.value = await res.json()
 })
 </script>

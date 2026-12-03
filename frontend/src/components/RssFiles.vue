@@ -18,7 +18,7 @@ import { ref, onMounted } from 'vue'
 const items = ref([])
 
 onMounted(async () => {
-  const res = await fetch('http://localhost:3000/rss')
+  const res = await fetch(`${import.meta.env.BASE_URL}api/rss.json`)
   items.value = await res.json()
 })
 </script>

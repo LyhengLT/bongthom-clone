@@ -2,3 +2,5 @@
 *.zip
 .DS_Store
 .idea/
+node_modules/
+frontend/dist/

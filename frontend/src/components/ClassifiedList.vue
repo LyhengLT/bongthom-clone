@@ -12,7 +12,7 @@ import { ref, onMounted } from 'vue'
 const ads = ref([])
 
 onMounted(async () => {
-  const res = await fetch('http://localhost:3000/latest-classified')
+  const res = await fetch(`${import.meta.env.BASE_URL}api/latest-classified.json`)
   ads.value = await res.json()
 })
 </script>
