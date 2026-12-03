@@ -4,7 +4,7 @@
 <template>
      <header>
     <div class="header">
-      <img src="/images/BTDCLogo1.gif" alt="BongThomLogo">
+      <img src="/images/BTDCLogo1.gif" width="90" height="108" alt="BongThomLogo">
       <div class="header-text">
         <div class="header-titles">
           <span id="headertext1">Bong Thom</span>

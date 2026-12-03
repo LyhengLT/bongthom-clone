@@ -8,12 +8,10 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref } from 'vue'
+import otherAnnouncementData from '../data/other-announcement.json'
 
-const items = ref([])
-
-onMounted(async () => {
-  const res = await fetch(`${import.meta.env.BASE_URL}api/other-announcement.json`)
-  items.value = await res.json()
-})
+// Bundled at build time so the list renders with the first paint
+// instead of appearing after a fetch and pushing the page down.
+const items = ref(otherAnnouncementData)
 </script>

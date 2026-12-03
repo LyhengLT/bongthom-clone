@@ -19,7 +19,7 @@
           <td class="sidebar" style="padding-right: 6px">
             <table class="sidebar-table">
               <tbody>
-                <tr><td><img src="/images/secure.gif" alt="secure"></td></tr>
+                <tr><td><img src="/images/secure.gif" width="13" height="13" alt="secure"></td></tr>
                 <tr class="quicklink"><td>Quick Links</td></tr>
                 <tr class="search">
                   <td>

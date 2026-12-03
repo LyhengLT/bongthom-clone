@@ -4,7 +4,7 @@
     <tr class="rss-info">
       <td>
         <a href="#">
-          <img src="/images/feed-icon.gif" alt="rss" class="rss-icon">
+          <img src="/images/feed-icon.gif" width="16" height="16" alt="rss" class="rss-icon">
           {{ item.link }}
         </a>
       </td>
@@ -13,12 +13,10 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref } from 'vue'
+import rssData from '../data/rss.json'
 
-const items = ref([])
-
-onMounted(async () => {
-  const res = await fetch(`${import.meta.env.BASE_URL}api/rss.json`)
-  items.value = await res.json()
-})
+// Bundled at build time so the list renders with the first paint
+// instead of appearing after a fetch and pushing the page down.
+const items = ref(rssData)
 </script>
